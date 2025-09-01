@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Umashankar D.K | Portfolio</title>
+  <style>
+    /* Dark elegant background */
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #1a1a2e, #162447, #1f4068, #1b1b2f);
+      color: white;
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: flex-start;
+      padding: 60px 20px;
+      gap: 50px;
+    }
+
+    /* Profile photo animation and hover */
+    .profile-photo {
+      width: 250px;
+      height: 250px;
+      border-radius: 50%;
+      border: 4px solid white;
+      object-fit: cover;
+      animation: photoFadeZoom 2s ease forwards;
+      opacity: 0;
+      transition: transform 0.5s ease, box-shadow 0.5s ease;
+    }
+
+    .profile-photo:hover {
+      transform: scale(1.1) rotate(5deg);
+      box-shadow: 0 0 30px rgba(255, 255, 255, 0.6);
+    }
+
+    @keyframes photoFadeZoom {
+      0% { opacity: 0; transform: scale(0.5); }
+      100% { opacity: 1; transform: scale(1); }
+    }
+
+    /* Name typing + glow effect */
+    .animated-name {
+      font-size: 2.5rem;
+      font-weight: bold;
+      white-space: nowrap;
+      border-right: 4px solid orange;
+      overflow: hidden;
+      width: 16ch; 
+      animation: typing 3s steps(16) 1, blink 0.7s step-end infinite alternate, glow 2s ease-in-out infinite alternate;
+      margin-top: 20px;
+    }
+
+    @keyframes typing {
+      from { width: 0; }
+      to { width: 16ch; }
+    }
+
+    @keyframes blink {
+      50% { border-color: transparent; }
+    }
+
+    @keyframes glow {
+      0% { text-shadow: 0 0 5px #ff8a00, 0 0 10px #ff8a00; }
+      50% { text-shadow: 0 0 10px #e52e71, 0 0 20px #e52e71; }
+      100% { text-shadow: 0 0 5px #9c27b0, 0 0 15px #9c27b0; }
+    }
+
+    /* Biography slide-in */
+    .bio {
+      max-width: 600px;
+      text-align: left;
+      opacity: 0;
+      animation: slideIn 2s ease forwards;
+      animation-delay: 1.5s;
+    }
+
+    @keyframes slideIn {
+      from { opacity: 0; transform: translateX(50px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+
+    .bio h2 {
+      color: #ff8a00;
+      margin-bottom: 15px;
+    }
+
+    .bio p {
+      line-height: 1.6;
+      margin-bottom: 10px;
+    }
+
+    /* Responsive for smaller screens */
+    @media (max-width: 900px) {
+      .container {
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+      }
+
+      .bio {
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div>
+      <img src="umashankar.jpeg" alt="Umashankar Photo" class="profile-photo">
+      <h1 class="animated-name">Umashankar D.K</h1>
+    </div>
+    <div class="bio">
+      <h2>About Me</h2>
+      <p>
+        My name is <strong>Umashankar D.K</strong>, and I come from the town of <strong>Dharmavaram</strong>. I am currently pursuing a career in business, dedicating myself to growing and succeeding in every venture I take on.
+      </p>
+      <p>
+        One of my passions is writing in my diary. I enjoy capturing every memory, experience, and moment, preserving them as reflections of my journey through life. This habit helps me cherish both small and significant experiences alike.
+      </p>
+      <p>
+        I am a gentle, calm, and innocent person with a sincere heart and good intentions. I deeply respect elders and always value people and relationships over money. Throughout my life, I have worked hard and prioritized meaningful connections above material wealth.
+      </p>
+      <p>
+        I believe in living thoughtfully, appreciating those around me, and storing all important memories in my diary. These practices shape me into someone who values kindness, integrity, and meaningful human connections above all else.
+      </p>
+    </div>
+  </div>
+
+</body>
+</html>
